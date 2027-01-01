@@ -12,8 +12,8 @@ importers:
         specifier: ^1.25.3
         version: 1.32.3(zod@4.6.7)
       diff:
-        specifier: ^9.0.0
-        version: 9.0.0
+        specifier: ^10.0.0
+        version: 10.0.1
       file-type:
         specifier: ^22.0.0
         version: 22.4.0
@@ -21,7 +21,7 @@ importers:
         specifier: ^6.2.3
         version: 6.3.1
       marked:
-        specifier: ^18.4.5
+        specifier: ^18.0.0
         version: 18.4.5
       turndown:
         specifier: ^7.2.2
@@ -691,9 +691,8 @@ packages:
     resolution: {integrity: sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ==}
     engines: {node: '>=8'}
 
-  diff@9.0.0:
-    resolution: {integrity: sha512-svtcdpS8CgJyqAjEQIXdb3OjhFVVYjzGAPO8WGCmRbrml64SPw/jJD4GoE98aR7r25A0XcgrK3F02yw9R/vhQw==}
-    engines: {node: '>=0.3.1'}
+  diff@10.0.1:
+    resolution: {integrity: sha512-fWUzbsVHDNoW/++dd0s3nrRiidk2uU12VJYV+km5D1KrDmYeBytG2aNcdHQqB/M2dHGBtrKAV2/sFVCvk1392w==}
 
   docker-compose@1.5.0:
     resolution: {integrity: sha512-O+eD6c63+BJORUWddXA7uAlI6H1KLDPd/aS14k73nXYpFliM48C3xrrKB3sXsR1Fp/rHUZQe7+fJ+QA7+jepyw==}
@@ -1876,7 +1875,7 @@ snapshots:
 
   '@types/diff@8.0.0':
     dependencies:
-      diff: 9.0.0
+      diff: 10.0.1
 
   '@types/docker-modem@3.0.6':
     dependencies:
@@ -2207,7 +2206,7 @@ snapshots:
 
   detect-libc@2.1.2: {}
 
-  diff@9.0.0: {}
+  diff@10.0.1: {}
 
   docker-compose@1.5.0:
     dependencies:
